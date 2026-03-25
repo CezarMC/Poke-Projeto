@@ -32,8 +32,8 @@ pokeApi.getPokemonDetail({ url: `https://pokeapi.co/api/v2/pokemon/${pokemonId}/
                         <img src="${pokemon.photo}" alt="${pokemon.name}">
                     </div>
                     <div class="info">
-                        <span class="caracterist">weight</span>
-                        <span>Height</span>
+                        <span class="caracterist">Height</span>
+                        <span>Weight</span>
                     </div>
                     <div class="info">
                         <span class="caracterist">${heightFloat} M</span>
@@ -67,7 +67,7 @@ pokeApi.getPokemonDetail({ url: `https://pokeapi.co/api/v2/pokemon/${pokemonId}/
                      ${pokemon.moves.slice(4, 8).map(move => `<ol class="namestat">${move}</ol>`).join('')}
                      </div>
                      <div class="stat">
-                     ${pokemon.moves.slice(4, 8).map(move => `<ol class="namestat">${move}</ol>`).join('')}
+                     ${pokemon.moves.slice(8, 12).map(move => `<ol class="namestat">${move}</ol>`).join('')}
                      </div>
                  </ol>
              </div>
